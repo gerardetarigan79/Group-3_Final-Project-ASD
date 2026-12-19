@@ -28,11 +28,9 @@ public class Main {
             }else if(choice.equals("2")){
                 browseCategory();
             }else if(choice.equals("3")){
-                showLayout();
-            }else if(choice.equals("4")){
                 running = false;
             }else{
-                System.out.println("Invalid choice \"" + choice + "\". Please enter a number from 1 to 4.");
+                System.out.println("Invalid choice \"" + choice + "\". Please enter a number from 1 to 3.");
             }
         }
         System.out.println("Goodbye!");
@@ -44,10 +42,12 @@ public class Main {
         System.out.println("       CAMPUS LIBRARY BOOK FINDER");
         System.out.println("            Group 3 - ASD FP");
         System.out.println(LINE);
+        System.out.println("--- Library layout ---");
+        tree.printTree(graph.names);
+        System.out.println(THIN);
         System.out.println(" 1. Find a book");
         System.out.println(" 2. Browse a category (sorted shelf list)");
-        System.out.println(" 3. Show library layout (tree)");
-        System.out.println(" 4. Exit");
+        System.out.println(" 3. Exit");
         System.out.println(THIN);
     }
 
@@ -199,11 +199,5 @@ public class Main {
                 }
             }
         }
-    }
-
-    private static void showLayout(){
-        System.out.println();
-        System.out.println("--- Library layout ---");
-        tree.printTree(graph.names);
     }
 }

@@ -1,3 +1,4 @@
+package src;
 class LibraryData {
 
     // Pathway stops are the graph nodes. Aisle r-c is the stop in aisle r at shelf column c.
